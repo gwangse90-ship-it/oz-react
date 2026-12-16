@@ -1,0 +1,17 @@
+{
+  "name": "mongoose-blog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node validate.ts",
+    "crud": "node --env-file=.env crud.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "mongoose": "9.13.4"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.0.2"
+  }
+}
